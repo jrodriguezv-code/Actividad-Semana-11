@@ -1,0 +1,6 @@
+El login es el proceso por el que un usuario ingresa sus datos para acceder a su cuenta.
+Sirve para confirmar que la persona es realmente quien dice ser antes de permitirle usar funciones privadas.
+Algunas rutas deben protegerse porque contienen información personal o permiten realizar acciones que no todos deben poder hacer.
+Sin protección, cualquiera podría ver datos de otros usuarios o cambiar información sin permiso.
+No se debe mostrar públicamente contraseñas, tokens de acceso, datos de identidad ni detalles bancarios.
+También es importante proteger nombres de usuario y correos si se usan para iniciar sesión.

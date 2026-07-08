@@ -1,0 +1,6 @@
+La pantalla principal muestra una lista de causas abiertas con su nombre breve y un resumen.
+Cada causa tiene un botón visible para apoyar, junto a un contador que muestra cuántas personas ya la respaldan.
+También hay un formulario sencillo para crear una nueva causa, con campos para título, descripción y fecha de inicio.
+En el mismo panel se puede ver el total de apoyos acumulados para cada causa.
+La vista es limpia, con secciones separadas para causas disponibles y el formulario de creación.
+De esta forma, el usuario puede descubrir causas, sumarse con un apoyo y registrar nuevas necesidades de forma clara.

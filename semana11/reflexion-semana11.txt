@@ -1,0 +1,5 @@
+La actividad de esta semana me ayudó a entender cómo diseñar una plataforma comunitaria.
+Aprendí a definir entidades y campos importantes como causas, apoyos y eventos.
+También comprendí por qué es necesario proteger rutas con login y no exponer datos sensibles.
+Al crear la interfaz, vi que la claridad y la accesibilidad son clave para que las personas usen el sitio.
+Esta experiencia me permite tener una visión más completa de cómo funciona una aplicación desde los datos hasta la interacción.

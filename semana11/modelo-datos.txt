@@ -1,0 +1,27 @@
+
+Entidad: Voluntario
+
+Campos principales:
+- id
+- nombre
+- correo
+- telefono
+- habilidades
+- disponibilidad
+
+Propósito:
+Guardar información de los voluntarios que participan en la plataforma para poder conectarlos con causas y oportunidades de apoyo.
+
+Entidad: Evento
+
+Campos principales:
+- id
+- causa_id
+- nombre
+- descripcion
+- fecha
+- lugar
+- cupo
+
+Propósito:
+Registrar eventos organizados para apoyar causas comunitarias, permitiendo planificar y promocionar actividades de participación.
